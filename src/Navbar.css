@@ -1,0 +1,26 @@
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background-color: aqua;
+    color: white;
+}
+.logo{
+    font-size: 24px;
+    font-weight: bold;
+}
+.nav-links{
+    list-style: none;
+    display: flex;
+    gap:20px;
+}
+.nav-links li a{
+    text-decoration: none;
+    color: azure;
+    font-weight: 500;
+    transition:color 500;
+}
+.nav-links li a {
+    color: #f1d1d1;
+}
